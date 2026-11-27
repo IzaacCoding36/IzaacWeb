@@ -19,6 +19,26 @@
   --transition: all 0.3s ease;
 }
 
+/* Webkit scrollbar styling */
+
+::selection {
+  background: var(--primary-yellow);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-lime);
+  border-radius: var(--border-radius);
+}
+
 * {
   box-sizing: border-box;
 }
