@@ -35,9 +35,13 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--primary-lime);
+  background: green;
   border-radius: var(--border-radius);
 }
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-lime);
+} 
 
 * {
   box-sizing: border-box;
